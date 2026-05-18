@@ -1,0 +1,226 @@
+# Playwright SauceDemo Automation Framework
+
+A modern end-to-end automation framework built using Playwright + TypeScript for UI, API, and Mobile Emulation testing.
+
+---
+
+# Features
+
+- UI Automation Testing
+- API Automation Testing
+- Mobile Emulation Testing
+- Page Object Model (POM)
+- Reusable Fixtures
+- Parallel Execution
+- Retry Handling
+- HTML Reporting
+- Trace Viewer Support
+- Environment Variable Handling
+- CI/CD Ready Framework
+
+---
+
+# Tech Stack
+
+- Playwright
+- TypeScript
+- Node.js
+- dotenv
+
+---
+
+# Project Structure
+
+```text
+playwright_sauce_demo/
+│
+├── pages/
+│   ├── LoginPage.ts
+│   ├── InventoryPage.ts
+│   └── CartPage.ts
+│
+├── fixtures/
+│   └── baseFixture.ts
+│
+├── tests/
+│   ├── ui/
+│   ├── api/
+│   └── mobile/
+│
+├── utils/
+│   └── testData.ts
+│
+├── .github/
+│   └── workflows/
+│
+├── playwright.config.ts
+├── package.json
+├── tsconfig.json
+├── .env.example
+└── README.md
+```
+
+---
+
+# Test Coverage
+
+## UI Test Cases
+
+- Valid Login Test
+- Invalid Login Test
+- Add Product To Cart
+- Verify Cart Badge
+- Logout Validation
+
+## API Test Cases
+
+- Validate Users API
+- API Response Validation
+- Response Header Validation
+
+## Mobile Test Cases
+
+- Mobile Login Test using iPhone 13 emulation
+
+---
+
+# Framework Design
+
+This framework follows modern automation best practices:
+
+- Page Object Model for maintainability
+- Centralized fixtures for reusable setup
+- Environment variable handling for secrets
+- Parallel execution for faster regression runs
+- Retry mechanism for flaky test handling
+- Scalable folder structure for future enhancements
+
+---
+
+# Installation
+
+## Clone Repository
+
+```bash
+git clone <your-github-repo-url>
+```
+
+## Navigate To Project
+
+```bash
+cd playwright_sauce_demo
+```
+
+## Install Dependencies
+
+```bash
+npm install
+```
+
+## Install Playwright Browsers
+
+```bash
+npx playwright install
+```
+
+---
+
+# Environment Setup
+
+Create a `.env` file in the project root:
+
+```env
+REQRES_API_KEY=your_api_key_here
+```
+
+---
+
+# Run Tests
+
+## Run All Tests
+
+```bash
+npx playwright test
+```
+
+## Run UI Tests
+
+```bash
+npx playwright test tests/ui
+```
+
+## Run API Tests
+
+```bash
+npx playwright test tests/api
+```
+
+## Run Mobile Tests
+
+```bash
+npx playwright test tests/mobile
+```
+
+---
+
+# HTML Report
+
+## Open Playwright Report
+
+```bash
+npx playwright show-report
+```
+
+---
+
+# Reporting Features
+
+- HTML Reporting
+- Screenshots on Failure
+- Trace Viewer Support
+- Video Capture on Failure
+
+---
+
+# CI/CD Integration
+
+This framework supports GitHub Actions based CI execution.
+
+Example workflow included under:
+
+```text
+.github/workflows/
+```
+
+---
+
+# Mobile Testing
+
+Playwright device emulation is used for mobile browser testing.
+
+Example:
+- iPhone 13 emulation
+
+The framework can be extended in future for:
+- Appium
+- BrowserStack
+- Native mobile automation
+
+---
+
+# Best Practices Implemented
+
+- Reusable Page Objects
+- Reusable Fixtures
+- Secure API Key Handling
+- Environment-Based Configuration
+- Scalable Test Design
+- Maintainable Folder Structure
+
+---
+
+# Author
+
+Jansi Vimala Mary
+
+---
