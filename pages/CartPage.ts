@@ -8,6 +8,7 @@ export class CartPage {
     cartItem = '.inventory_item_name';
 
     async openCart() {
+        /*add comment by copilot*/
         await this.page.click(this.cartLink);
     }
 
